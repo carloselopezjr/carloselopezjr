@@ -33,6 +33,7 @@
   <p> ∝ modding retro consoles (dreamcast, ps2, gamecube)
   <p> ∝ UI/UX </p>
   <p> ∝ philosophy -- generally; im continuing my minor :)</p>
+  <p> ∝ horror games </p>
 
 ---
   <img src="https://i.pinimg.com/736x/46/1c/cf/461ccf0c73d026938f5208860519e2c2.jpg">
