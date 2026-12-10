@@ -17,22 +17,16 @@
   </pre>
   
 ## 𓆝 𓆟 𓆞 𓆝 𓆟
- 
-
 ## ꩜ Currently working on:
-  <p> ∝ redoing my old 2024 port!! finally</p>
+  <p> ∝ redoing my old 2025 port!! finally</p>
   <p> ∝ UDOIT version 4 release </p>
   <p> ∝ video game version of letterboxd </p>
   <p> ∝ live camera feed for fishtank </p>
   <p> ∝ Improving UI/UX skills </p>
   <p> ∝ being better</p>
 
-
-
 ## ♫♪.ılılıll|̲̅̅●̲̅̅|̲̅̅=̲̅̅|̲̅̅●̲̅̅|llılılı.♫♪
-
 ## ꩜ Currently interested in:
-
   <p> ∝ my fishtank (WIP) </p>
   <p> ∝ how systems work </p>
   <p> ∝ game dev</p>
